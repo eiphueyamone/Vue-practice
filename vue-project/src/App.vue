@@ -1,4 +1,4 @@
-<script setup>
+<!-- <script setup>
 // import Hello from './components/Hello.vue'  
 //import Rendering from './components/Rendering.vue'
 //import Attribute from './components/AttributeBindings.vue'
@@ -33,4 +33,26 @@ import congra from'./components/congra.vue'
   <Emits/>
   <Slots/>
   <congra/>
+</template> -->
+<script setup>
+import Navbar from './components/Navbar.vue'
+import Sidebar from './components/Sidebar.vue'
+</script>
+
+<template>
+  <div class="d-flex bg-light min-vh-100">
+
+    <Sidebar />
+
+    <div class="flex-grow-1 p-4">
+
+      <Navbar />
+
+      <div class="mt-4">
+        <router-view />
+      </div>
+
+    </div>
+
+  </div>
 </template>
